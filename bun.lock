@@ -3,7 +3,7 @@
   "configVersion": 0,
   "workspaces": {
     "": {
-      "name": "nomeon-template",
+      "name": "{{PROJECT_SLUG}}",
       "dependencies": {
         "@base-ui/react": "^1.6.0",
         "@hookform/resolvers": "^5.4.0",

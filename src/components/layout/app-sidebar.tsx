@@ -44,7 +44,6 @@ export function AppSidebar({
   session,
   ...props
 }: React.ComponentProps<typeof Sidebar> & { session: Session }) {
-
   return (
     <Sidebar collapsible="icon" {...props}>
       <SidebarHeader>
@@ -59,7 +58,7 @@ export function AppSidebar({
                 className="size-8 p-1 dark:invert"
               />
               <div className="flex flex-col gap-0.5 leading-none">
-                <span className="font-medium">Nomeon</span>
+                <span className="font-medium">{"{{PROJECT_NAME}}"}</span>
                 <span className="">Template</span>
               </div>
             </SidebarMenuButton>

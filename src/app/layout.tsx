@@ -17,8 +17,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Nomeon Template",
-  description: "Created by Nomeon | Stijn Nijhuis",
+  title: "{{PROJECT_NAME}}",
+  description: "A modern full-stack web application built with Next.js.",
 };
 
 export default function RootLayout({

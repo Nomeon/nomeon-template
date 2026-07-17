@@ -1,4 +1,4 @@
-# Nomeon Template
+# {{PROJECT_NAME}}
 
 A pragmatic full-stack starter for building authenticated web applications. It includes a Next.js App Router application, PostgreSQL and Prisma, Better Auth, a responsive shadcn/ui shell, dark mode, and a transactional password-reset email flow through Loops.
 
@@ -141,3 +141,9 @@ Start with these files when adapting the template:
 - `src/server/auth.ts` for authentication providers and session behavior
 
 Keep secrets in environment variables, not in source code or client-side variables. Variables prefixed with `NEXT_PUBLIC_` are exposed to the browser and must not contain credentials.
+
+## About This Template
+
+Created by [Nomeon](https://nomeon.nl) and Stijn Nijhuis.
+
+The default `public/logo.svg` is the Nomeon placeholder logo. Replace it when branding the generated project.

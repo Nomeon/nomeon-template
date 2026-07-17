@@ -10,7 +10,7 @@ export default function HomePage() {
           An opinionated, full-stack Next.js template
         </p>
         <h1 className="text-balance bg-linear-to-r from-blue-600 via-teal-400 to-blue-600 bg-clip-text text-5xl font-bold tracking-tight text-transparent sm:text-6xl md:text-7xl">
-          Nomeon&apos;s starter template
+          {"{{PROJECT_NAME}}'s starter template"}
         </h1>
         <p className="mx-auto mt-6 max-w-xl text-pretty text-base text-muted-foreground sm:text-lg">
           A focused foundation for building authenticated web applications
@@ -18,13 +18,21 @@ export default function HomePage() {
         </p>
 
         <div className="mt-9 flex flex-col justify-center gap-3 sm:flex-row">
-          <Link href="/register"
-            className={cn(buttonVariants({ size: "lg", variant: "default" }), "px-6")}
+          <Link
+            href="/register"
+            className={cn(
+              buttonVariants({ size: "lg", variant: "default" }),
+              "px-6",
+            )}
           >
             Create an account
           </Link>
-          <Link href="/login"
-            className={cn(buttonVariants({ size: "lg", variant: "outline" }), "px-6")}
+          <Link
+            href="/login"
+            className={cn(
+              buttonVariants({ size: "lg", variant: "outline" }),
+              "px-6",
+            )}
           >
             Log in
           </Link>
